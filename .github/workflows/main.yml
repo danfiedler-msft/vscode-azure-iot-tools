@@ -18,8 +18,8 @@ jobs:
         node-version: [14.x]
 
     steps:
-    - uses: actions/checkout@v2
-    - uses: actions/setup-node@v2.1.4
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+    - uses: actions/setup-node@c46424eee26de4078d34105d3de3cc4992202b1e # v2.1.4
       with:
         node-version: ${{ matrix.node-version }}
     - run: |
@@ -35,8 +35,8 @@ jobs:
         os: [ubuntu-latest, windows-latest]
         node-version: [14.x]
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v2.1.4
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: actions/setup-node@c46424eee26de4078d34105d3de3cc4992202b1e # v2.1.4
         with:
           node-version: ${{ matrix.node-version }}
       - run: npm i
